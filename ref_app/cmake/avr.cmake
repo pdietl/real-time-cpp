@@ -58,12 +58,12 @@ string(REPLACE ";" " " TARGET_LDFLAGS "${_TARGET_LDFLAGS}")
 
 
 set(FILES_TARGET
-    ${PATH_APP}/mcal/mcal_gcc_cxx_completion
-    ${PATH_APP}/util/STL/impl/avr/avr_hardware_random_device
-    ${PATH_APP}/util/STL/impl/cmath_impl_gamma
-    ${PATH_APP}/util/STL/impl/cmath_impl_hyperbolic
-    ${PATH_TGT}/startup/crt0
-    ${PATH_TGT}/startup/crt0_init_ram
-    ${PATH_TGT}/startup/crt1
-    ${PATH_TGT}/startup/int_vect
+    ${PATH_APP}/mcal/mcal_gcc_cxx_completion.cpp
+    ${PATH_APP}/util/STL/impl/avr/avr_hardware_random_device.cpp
+    ${PATH_APP}/util/STL/impl/cmath_impl_gamma.cpp
+    ${PATH_APP}/util/STL/impl/cmath_impl_hyperbolic.cpp
+    ${PATH_TGT}/startup/crt0.cpp
+    ${PATH_TGT}/startup/crt0_init_ram.cpp
+    ${PATH_TGT}/startup/crt1.cpp
+    ${PATH_TGT}/startup/int_vect.cpp
 )
